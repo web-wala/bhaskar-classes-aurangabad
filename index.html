@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhaskar Classes — Aurangabad | Coaching Institute</title>
+<meta name="description" content="Bhaskar Classes, Aurangabad — coaching institute for school subjects, board exams and competitive exam preparation. Open every day 5:00 AM – 10:00 PM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#14532d;--green2:#1e7a44;--lime:#a3e635;--sage:#eef4ea;--mint:#f7faf3;--ink:#182420;--muted:#5a6b60;--line:#dfe8d8;--white:#ffffff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--mint);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:'Sora',system-ui,sans-serif;color:var(--green)}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(20,83,45,.97);color:#fff;backdrop-filter:blur(6px)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:13px 20px;max-width:1120px;margin:0 auto}
+.logo{font-family:'Sora',sans-serif;font-size:21px;font-weight:800;letter-spacing:.3px}
+.logo span{color:var(--lime)}
+.nav nav a{color:#d7ead9;text-decoration:none;margin-left:22px;font-size:14.5px;font-weight:500}
+.nav nav a:hover{color:var(--lime)}
+.btn{display:inline-block;background:var(--lime);color:#14210f;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:12px;border:0;cursor:pointer;font-size:15px}
+.btn:hover{background:#bef264}
+.btn.ghost{background:transparent;color:var(--green);border:2px solid var(--green)}
+.hero{padding:56px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}
+.hero-main{background:var(--green);color:#fff;border-radius:24px;padding:44px 40px;position:relative;overflow:hidden}
+.hero-main .eyebrow{color:var(--lime);font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:12.5px}
+.hero-main h1{color:#fff;font-size:46px;line-height:1.08;margin:14px 0 14px}
+.hero-main p{color:#d7ead9;font-size:16.5px;max-width:480px}
+.hero-main .cta{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+.hero-main .btn.ghost{color:#fff;border-color:#fff}
+.hero-photo{border-radius:24px;overflow:hidden;position:relative;min-height:340px}
+.hero-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.hero-photo .tag{position:absolute;left:14px;bottom:14px;background:rgba(20,83,45,.92);color:#fff;font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:#e9f7ec;border:1px solid #bfe6c6;color:#1e7a34;font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px;margin-top:18px}
+.badge.closed{background:#fdecea;border-color:#f3c1ba;color:#a93226}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px}
+.tile.wide{grid-column:span 2}
+.tile.green{background:var(--green);color:#fff;border-color:var(--green)}
+.tile.green h3{color:#fff}
+.tile.green p{color:#d7ead9}
+.tile .ic{font-size:30px}
+.tile h3{font-size:20px;margin:10px 0 8px}
+.tile p{color:var(--muted);font-size:15px}
+.tile .time{margin-top:12px;font-weight:700;color:var(--green2);font-size:14px}
+.tile.green .time{color:var(--lime)}
+section{padding:52px 0}
+.sec-head{max-width:640px;margin:0 auto 36px}
+.sec-head .kicker{color:var(--green2);font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:12.5px}
+.sec-head h2{font-size:34px;margin:10px 0}
+.sec-head p{color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.split img{width:100%;height:380px;object-fit:cover;border-radius:20px}
+.split ul{list-style:none;margin-top:18px}
+.split li{padding:10px 0;border-bottom:1px solid var(--line);display:flex;gap:12px}
+.split li b{color:var(--green)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gallery figure{position:relative;border-radius:16px;overflow:hidden}
+.gallery img{width:100%;height:230px;object-fit:cover;display:block}
+.gallery figcaption{position:absolute;left:10px;bottom:10px;background:rgba(20,83,45,.88);color:#fff;font-size:12px;padding:4px 10px;border-radius:999px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+td,th{padding:13px 18px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+tr:last-child td{border-bottom:0}
+tr.today td{background:#ecf7e3;font-weight:700}
+tr.today td:first-child::after{content:"  •  Today";color:var(--green2);font-size:13px}
+.hours-wrap{max-width:620px;margin:0 auto}
+.form-card{max-width:620px;margin:0 auto;background:var(--green);color:#fff;border-radius:22px;padding:38px}
+.form-card h2{color:#fff;font-size:30px;margin-bottom:6px}
+.form-card p{color:#c6dccb;font-size:15px;margin-bottom:22px}
+.form-card label{display:block;font-size:14px;margin:14px 0 6px;color:#d7ead9}
+.form-card input,.form-card select,.form-card textarea{width:100%;padding:13px 14px;border-radius:10px;border:1px solid #2f6b47;background:#0f3d21;color:#fff;font-size:15px;font-family:inherit}
+.form-card input::placeholder,.form-card textarea::placeholder{color:#8fb89b}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:center}
+.contact-grid .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+.contact-grid .card h3{font-size:19px;margin:8px 0}
+.contact-grid .card p{color:var(--muted);font-size:15px}
+.contact-grid .card a{color:var(--green);font-weight:700;text-decoration:none}
+footer{background:var(--green);color:#a9c6b2;text-align:center;padding:28px 20px;font-size:14px}
+footer b{color:#fff}
+.sample-note{text-align:center;color:var(--muted);font-size:13px;margin-top:14px}
+@media(max-width:860px){.hero-grid,.split{grid-template-columns:1fr}.hero-main h1{font-size:34px}.bento{grid-template-columns:1fr}.tile.wide{grid-column:span 1}.gallery,.contact-grid{grid-template-columns:1fr}.nav nav{display:none}.hero-photo{min-height:260px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="logo">BHASKAR <span>CLASSES</span></div>
+    <nav><a href="#courses">Courses</a><a href="#about">About</a><a href="#timings">Timings</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="tel:+919122961854">📞 Call Now</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-main">
+      <div class="eyebrow">Coaching Institute • Aurangabad, Bihar</div>
+      <h1>Subah 5 baje se raat 10 baje tak — padhai, har roz.</h1>
+      <p>Bhaskar Classes — Aurangabad mein school subjects, board exams aur competitive exams ki taiyari, rozana lambi batch timings ke saath. Concepts clear, regular tests aur personal attention.</p>
+      <div class="cta">
+        <a class="btn" href="#enquiry">Admission Enquiry →</a>
+        <a class="btn ghost" href="https://wa.me/919122961854?text=Namaste%2C%20mujhe%20Bhaskar%20Classes%20ke%20batches%20ke%20baare%20mein%20jaanna%20hai." target="_blank" rel="noopener">💬 WhatsApp Us</a>
+      </div>
+      <div><span class="badge" id="openBadge">Checking timings…</span></div>
+    </div>
+    <div class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" alt="Students learning together in a coaching class">
+      <span class="tag">Sample photo</span>
+    </div>
+  </div>
+</section>
+
+<section id="courses" style="padding-top:16px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">What We Coach</div>
+      <h2>Courses &amp; Batches</h2>
+      <p>Har student ki zaroorat ke hisaab se batches — subah, dopahar aur shaam. Batch timing ke liye call ya WhatsApp karein.</p>
+    </div>
+    <div class="bento">
+      <div class="tile wide"><div class="ic">📚</div><h3>School Subjects</h3><p>School classes ke liye subject-wise coaching — concepts clear, homework help aur regular revision ke saath.</p><div class="time">Every day • 5:00 AM – 10:00 PM</div></div>
+      <div class="tile"><div class="ic">🎯</div><h3>Board Exam Preparation</h3><p>Board exams ki focused taiyari — previous papers, test series aur answer-writing practice.</p><div class="time">Every day • 5:00 AM – 10:00 PM</div></div>
+      <div class="tile"><div class="ic">🏆</div><h3>Competitive Exams</h3><p>Competitive exams ke liye guidance — basics se lekar mock tests tak, step-by-step taiyari.</p><div class="time">Every day • 5:00 AM – 10:00 PM</div></div>
+      <div class="tile green"><div class="ic">⏰</div><h3>Open 7 Days a Week</h3><p>Sunday bhi classes chalti hain — subah 5 baje se raat 10 baje tak. Apni suvidha ke hisaab se batch chunein.</p><div class="time">Sunday • 5:00 AM – 10:00 PM</div></div>
+      <div class="tile wide"><div class="ic">📝</div><h3>Tests &amp; Doubt-Clearing</h3><p>Regular tests se taiyari pakki, aur har topic ke baad doubts turant clear — taaki exam se pehle koi confusion na rahe.</p><div class="time">Every day • 5:00 AM – 10:00 PM</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="background:var(--sage)">
+  <div class="wrap split">
+    <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80" alt="Student writing notes while studying">
+    <div>
+      <div class="kicker" style="color:var(--green2);font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:12.5px">About Us</div>
+      <h2 style="font-size:32px;margin:10px 0">Aurangabad ke students ke liye ek bharosemand coaching center</h2>
+      <p style="color:var(--muted)">Bhaskar Classes Karma Road, Aurangabad mein students ko school aur competitive exams ki taiyari mein madad karta hai — chhote batches, personal attention aur regular tests ke saath.</p>
+      <ul>
+        <li>✅ <span><b>Regular batches</b> — roz subah 5 se raat 10 baje tak</span></li>
+        <li>✅ <span><b>Doubt-clearing sessions</b> — har topic ke baad doubts turant clear</span></li>
+        <li>✅ <span><b>Tests &amp; practice</b> — regular tests se exam ki taiyari pakki</span></li>
+        <li>✅ <span><b>Personal attention</b> — har student par dhyaan, sirf bheed nahi</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker">Campus Life</div><h2>Classroom Gallery</h2><p>Photos are sample images — the institute's own photos will be added here.</p></div>
+    <div class="gallery">
+      <figure><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=80" alt="Study books and learning material"><figcaption>Sample photo</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=80" alt="Students studying on a laptop"><figcaption>Sample photo</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=80" alt="Classroom learning session"><figcaption>Sample photo</figcaption></figure>
+    </div>
+    <p class="sample-note">All photos on this page are sample images for demo purposes.</p>
+  </div>
+</section>
+
+<section id="timings" style="background:var(--sage)">
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker">Visit Us</div><h2>Class Timings</h2><p>Aaj ka din highlight kiya gaya hai — aayein to timing check karke aayein.</p></div>
+    <div class="hours-wrap">
+      <table id="hoursTable">
+        <tr><th>Day</th><th>Timings</th></tr>
+        <tr data-day="0"><td>Sunday</td><td>5:00 AM – 10:00 PM</td></tr>
+        <tr data-day="1"><td>Monday</td><td>5:00 AM – 10:00 PM</td></tr>
+        <tr data-day="2"><td>Tuesday</td><td>5:00 AM – 10:00 PM</td></tr>
+        <tr data-day="3"><td>Wednesday</td><td>5:00 AM – 10:00 PM</td></tr>
+        <tr data-day="4"><td>Thursday</td><td>5:00 AM – 10:00 PM</td></tr>
+        <tr data-day="5"><td>Friday</td><td>5:00 AM – 10:00 PM</td></tr>
+        <tr data-day="6"><td>Saturday</td><td>5:00 AM – 10:00 PM</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="enquiry">
+  <div class="wrap">
+    <div class="form-card">
+      <h2>Admission Enquiry</h2>
+      <p>Form bhariye — aapki enquiry seedha hamare WhatsApp par pahunch jayegi. Hum jald reply karenge.</p>
+      <form onsubmit="sendEnquiry(event)">
+        <label>Student ka naam *</label>
+        <input id="fName" type="text" placeholder="Jaise: Rahul Kumar" required>
+        <label>Class / Course *</label>
+        <select id="fCourse">
+          <option>School Subjects</option>
+          <option>Board Exam Preparation</option>
+          <option>Competitive Exams</option>
+          <option>Other / Not sure yet</option>
+        </select>
+        <label>Parent / Student mobile number *</label>
+        <input id="fPhone" type="tel" placeholder="10-digit mobile number" required>
+        <label>Message (optional)</label>
+        <textarea id="fMsg" rows="3" placeholder="Koi sawaal ho to yahan likhein…"></textarea>
+        <br><br>
+        <button class="btn" type="submit" style="width:100%">Send Enquiry on WhatsApp →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker">Get In Touch</div><h2>Contact Us</h2></div>
+    <div class="contact-grid">
+      <div class="card"><div class="ic">📍</div><h3>Address</h3><p>Shiv Mandir Bijali Office, Karma Rd, near Hotel Jhari Palace, Aurangabad, Bihar 824101</p></div>
+      <div class="card"><div class="ic">📞</div><h3>Call Us</h3><p><a href="tel:+919122961854">+91 91229 61854</a></p></div>
+      <div class="card"><div class="ic">💬</div><h3>WhatsApp</h3><p><a href="https://wa.me/919122961854" target="_blank" rel="noopener">Chat on WhatsApp →</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <b>Bhaskar Classes</b> • Karma Rd, Aurangabad, Bihar 824101 • 📞 +91 91229 61854<br>
+  Demo website made by <b>Web Wala</b> • Photos on this page are sample images for demo purposes.
+</footer>
+
+<script>
+const HOURS = {0:[[300,1320]],1:[[300,1320]],2:[[300,1320]],3:[[300,1320]],4:[[300,1320]],5:[[300,1320]],6:[[300,1320]]};
+function updateOpen(){
+  const now = new Date();
+  const day = now.getDay();
+  const mins = now.getHours()*60 + now.getMinutes();
+  const open = (HOURS[day]||[]).some(([o,c]) => mins >= o && mins < c);
+  const badge = document.getElementById('openBadge');
+  badge.textContent = open ? '● Open Now — classes chal rahi hain' : '● Closed Now — kal ke batch ke liye enquiry karein';
+  badge.classList.toggle('closed', !open);
+  document.querySelectorAll('#hoursTable tr[data-day]').forEach(tr=>{
+    tr.classList.toggle('today', +tr.dataset.day === day);
+  });
+}
+function sendEnquiry(e){
+  e.preventDefault();
+  const name = document.getElementById('fName').value.trim();
+  const course = document.getElementById('fCourse').value;
+  const phone = document.getElementById('fPhone').value.trim();
+  const msg = document.getElementById('fMsg').value.trim();
+  let text = 'Namaste! Main ' + name + ' hoon. Mujhe Bhaskar Classes mein admission ke baare mein jaanna hai.\nCourse: ' + course + '\nMera mobile: ' + phone;
+  if(msg) text += '\nMessage: ' + msg;
+  window.open('https://wa.me/919122961854?text=' + encodeURIComponent(text), '_blank');
+}
+updateOpen();
+</script>
+</body>
+</html>
